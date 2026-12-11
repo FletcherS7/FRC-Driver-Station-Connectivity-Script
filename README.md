@@ -2,7 +2,9 @@
 
 ![](https://img.shields.io/github/v/release/FletcherS7/FRC-Driver-Station-Connectivity-Script)&nbsp;![](https://img.shields.io/badge/Windows-10%2B-success)&nbsp;![](https://img.shields.io/github/license/FletcherS7/FRC-Driver-Station-Connectivity-Script)
 
-## PowerShell Version
+Please Note version of this script is for the National Instruments version of the DS and is no longer maintained
+
+## NI DS PowerShell Version
 A PowerShell script that performs the most common fixes for Driver Station comm's issues to the FRC Field Network
 
 Because of the default PowerShell restrictions in Windows. The FFS_Connect.ps1 is run by Launch_FFS_ConnectPS.bat
