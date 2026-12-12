@@ -1,7 +1,7 @@
 @echo off
 setlocal
 rem Created by Fletcher Salesky
-rem Revert FFS Connect Changes Powershell Launcher (This version from 2026-12-11)
+rem Revert FFS Connect Changes Powershell Launcher (This version from 2026-12-12)
 
 Title Revert FFS Connect Changes
 rem fancy color

@@ -1,7 +1,7 @@
 @echo off
 setlocal
 rem Created by Fletcher Salesky
-rem FFS Connect Powershell Launcher (This version from 2026-12-11)
+rem FFS Connect Powershell Launcher (This version from 2026-12-12)
 rem Launcher for a PowerShell script that performs the most common fixes for Driver Station communication issues to the FIRST Robotics Competition Field Management System Field Network.
 rem Learn more about this script, get updates, and contribute at https://driverstation.dev
 

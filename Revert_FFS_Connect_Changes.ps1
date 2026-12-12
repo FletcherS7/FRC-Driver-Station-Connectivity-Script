@@ -1,5 +1,5 @@
 # Created by Fletcher Salesky
-# This Script undoes the changes made by FFS Connect (This version from 2026-12-11)
+# This Script undoes the changes made by FFS Connect (This version from 2026-12-12)
 #Learn more about this script, get updates, and contribute at https://driverstation.dev
 
 #Warn if the script was not launched as admin, most of the commands below will fail without it.

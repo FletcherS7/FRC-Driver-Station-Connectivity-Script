@@ -4,7 +4,7 @@ echo "  / /_  / /_   \__ \   / /   / / / /  |/ /  |/ / __/ / /     / /   "
 echo " / __/ / __/  ___/ /  / /___/ /_/ / /|  / /|  / /___/ /___  / /    "
 echo "/_/   /_/    /____/   \____/\____/_/ |_/_/ |_/_____/\____/ /_/     "
 echo "                                                                   "
-echo "FFS Connect (This version from 2026-12-11)"
+echo "FFS Connect (This version from 2026-12-12)"
 echo "Created by Fletcher Salesky"
 #A PowerShell script that performs the most common fixes for Driver Station communication issues to the FIRST Robotics Competition Field Management System Field Network.
 #Supports the FIRST Driver Station (2027+).

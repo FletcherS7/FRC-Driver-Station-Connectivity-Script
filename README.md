@@ -15,7 +15,7 @@ The script pauses between major stages so the FTA/FTAA can read the output and c
 Disables all three Windows Firewall profiles (Domain, Private, Public) and verifies the active enforced state (`ActiveStore`). Warns if Group Policy keeps any firewall profile enabled or set to ignore local firewall rules.
 
 ### Check for Third-Party Firewalls
-Queries Windows Security Center for registered third-party firewalls (e.g., Norton, McAfee, Bitdefender) and warns if any are installed or turned on, since this script cannot disable them.
+Queries Windows Security Center for registered third-party firewalls (e.g., Norton, McAfee, Bitdefender) and warns if any are installed or turned on.
 
 ### Enable Firewall Rules for Field Network Comms
 Creates (or updates and enables) Windows Firewall allow rules in case Group Policy keeps the firewall enabled (and permits local rules):
